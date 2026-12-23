@@ -1,2 +1,2 @@
 # Cp
-here by i am storing competative programming  progress
+here by i am storing Competitive Programming.  progress
